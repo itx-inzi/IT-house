@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - ATHEX IT HOUSE</title>
+    <link rel="stylesheet" href="/css/courses.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">ATHEX IT HOUSE</span>
+            </a>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="/pages/about.html">About</a></li>
+                <li><a href="/pages/courses.html" class="active">Courses</a></li>
+                <li><a href="/pages/contact.html">Contact</a></li>
+                <li><a href="https://athexhacker.github.io/web/" class="btn-nav">Portfolio</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Our Courses</h1>
+            <p class="page-breadcrumb">Home > Courses</p>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="courses-filters">
+        <div class="container">
+            <div class="filters-wrapper">
+                <div class="search-box">
+                    <input type="text" id="searchCourses" placeholder="Search courses..." class="search-input">
+                    <button class="search-btn">🔍</button>
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">All Courses</button>
+                    <button class="filter-btn" data-category="web-development">Web Development</button>
+                    <button class="filter-btn" data-category="design">Frontend</button>
+                    <button class="filter-btn" data-category="data-science">full stack</button>
+                    <button class="filter-btn" data-category="marketing">Cyber Security</button>
+                    <button class="filter-btn" data-category="business">Android Hacking</button>
+                </div>
+                <div class="sort-dropdown">
+                    <select id="sortCourses" class="sort-select">
+                        <option value="popular">Most Popular</option>
+                        <option value="newest">Newest First</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Highest Rated</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="all-courses">
+        <div class="container">
+            <div class="courses-count">
+                <p>Showing <span id="coursesCount">5+</span> courses</p>
+            </div>
+            <div class="courses-grid" id="allCoursesGrid">
+                <!-- Courses will be loaded dynamically -->
+            </div>
+            <div class="pagination" id="pagination">
+                <!-- Pagination will be generated dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-logo">ATHEX IT HOUSE</h3>
+                    <p>Empowering learners worldwide with quality education and professional development.</p>
+                    <div class="social-links">
+                        <a href="https://www.youtube.com/@inziXploit444"><span>▶️</span></a>
+                        <a href="https://web.facebook.com/?_rdc=1&_rdr#"><span>ⓕ</span></a>
+                        <a href="https://www.instagram.com/itx_athex86/"><span>🅾</span></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="/pages/about.html">About Us</a></li>
+                        <li><a href="/pages/courses.html">Courses</a></li>
+                        <li><a href="/pages/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Popular Courses</h4>
+                    <ul>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Cyber Security</a></li>
+                        <li><a href="#">Android Hacking</a></li>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>📧 athexithouse@gmail.com</li>
+                        <li>📞 +92 3490916663</li>
+                        <li>📍 Kaddi Swabi</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ATHEX IT HOUSE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="javascript/script.js"></script>
+</body>
+</html>
